@@ -40,6 +40,7 @@
       margin: 0 auto 14px;
       display: flex;
       justify-content: flex-end;
+      gap: 8px;
     }
 
     .btn-print {
@@ -55,6 +56,21 @@
 
     .btn-print:hover {
       background: #172554;
+    }
+
+    .btn-link {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 9.3pt;
+      padding: 8px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .btn-link:hover {
+      background: var(--accent-soft);
     }
 
     .page {
@@ -351,6 +367,7 @@
 </head>
 <body>
   <div class="toolbar no-print">
+    <a class="btn-link" href="lettre.html">Voir la lettre de motivation</a>
     <button class="btn-print" onclick="window.print()">Exporter en PDF (Ctrl+P)</button>
   </div>
 
