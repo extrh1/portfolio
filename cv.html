@@ -7,7 +7,7 @@
   <style>
     @page {
       size: A4;
-      margin: 12mm 14mm;
+      margin: 0;
     }
 
     :root {
@@ -25,12 +25,12 @@
 
     body {
       margin: 0;
-      padding: 24px 12px 48px;
+      padding: 0;
       background: #e2e8f0;
       color: var(--ink);
       font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
-      font-size: 9.7pt;
-      line-height: 1.48;
+      font-size: 8.2pt;
+      line-height: 1.30;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
@@ -75,27 +75,26 @@
 
     .page {
       width: 210mm;
-      min-height: 297mm;
-      margin: 0 auto 20px;
+      height: 297mm;
+      margin: 0 auto;
       background: #ffffff;
       border-radius: 6px;
       box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
-      padding: 15mm 16mm;
-      page-break-after: always;
+      padding: 8mm 12mm 7mm;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
     }
 
     .page:last-child {
-      page-break-after: auto;
       margin-bottom: 0;
     }
 
     .header {
       border-top: 4px solid var(--accent);
       border-bottom: 1px solid var(--line);
-      padding: 14px 0 14px 14px;
-      margin-bottom: 16px;
+      padding: 7px 0 7px 10px;
+      margin-bottom: 8px;
       border-left: 1px solid #e2e8f0;
       background: linear-gradient(90deg, #f8fafc 0%, #ffffff 58%);
     }
@@ -110,7 +109,7 @@
 
     .header h1 {
       margin: 0;
-      font-size: 20.5pt;
+      font-size: 18pt;
       letter-spacing: 0.8px;
       font-weight: 800;
       color: var(--ink);
@@ -119,8 +118,8 @@
     .header .role {
       color: var(--accent);
       font-weight: 600;
-      font-size: 10pt;
-      margin-top: 3px;
+      font-size: 9.3pt;
+      margin-top: 1px;
     }
 
     .availability {
@@ -135,8 +134,8 @@
     }
 
     .meta {
-      margin-top: 10px;
-      font-size: 8.7pt;
+      margin-top: 5px;
+      font-size: 8pt;
       color: var(--muted);
       display: flex;
       flex-wrap: wrap;
@@ -154,26 +153,26 @@
     }
 
     h2 {
-      font-size: 9.8pt;
+      font-size: 9pt;
       text-transform: uppercase;
       letter-spacing: 1.2px;
       color: var(--accent);
-      margin: 16px 0 9px;
-      padding: 0 0 5px 10px;
+      margin: 6px 0 4px;
+      padding: 0 0 2px 8px;
       border-bottom: 1px solid #dbe3ef;
       border-left: 3px solid var(--accent);
       font-weight: 700;
     }
 
     p {
-      margin: 0 0 8px;
+      margin: 0 0 5px;
       color: #1e293b;
     }
 
     .profile {
       border-left: 3px solid #93c5fd;
       background: #f8fafc;
-      padding: 10px 12px;
+      padding: 7px 9px;
       border-radius: 0 5px 5px 0;
       margin-bottom: 4px;
       text-align: justify;
@@ -182,7 +181,7 @@
     .skills-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 9px 14px;
+      gap: 5px 8px;
     }
 
     .skill-card {
@@ -190,7 +189,7 @@
       border: 1px solid var(--line);
       border-left: 3px solid var(--accent);
       border-radius: 5px;
-      padding: 9px 12px;
+      padding: 5px 8px;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
 
@@ -208,13 +207,9 @@
       border-left: 3px solid #94a3b8;
       border-radius: 5px;
       background: #ffffff;
-      padding: 10px 12px 10px;
-      margin-bottom: 10px;
+      padding: 5px 8px;
+      margin-bottom: 4px;
       box-shadow: 0 2px 7px rgba(15, 23, 42, 0.035);
-    }
-
-    .block:last-of-type {
-      border-bottom: none;
     }
 
     .block-head {
@@ -223,7 +218,7 @@
       align-items: baseline;
       gap: 12px;
       font-weight: 700;
-      font-size: 10pt;
+      font-size: 9.2pt;
       color: var(--ink);
     }
 
@@ -241,12 +236,12 @@
     }
 
     ul {
-      margin: 4px 0 0 18px;
+      margin: 2px 0 0 16px;
       padding: 0;
     }
 
     li {
-      margin-bottom: 3.5px;
+      margin-bottom: 2px;
       color: #334155;
     }
 
@@ -255,12 +250,19 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 16px;
-      padding: 9px 12px;
+      padding: 5px 8px;
       border-radius: 5px;
       background: var(--surface);
       border: 1px solid var(--line);
       border-left: 3px solid var(--accent);
-      margin-bottom: 8px;
+      margin-bottom: 4px;
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 12px;
+      align-items: start;
     }
 
     .edu-title {
@@ -271,7 +273,7 @@
     .qualities-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 4px;
       margin-top: 4px;
     }
 
@@ -279,16 +281,16 @@
       background: var(--surface);
       border: 1px solid var(--line);
       color: var(--ink);
-      font-size: 8.7pt;
+      font-size: 8.2pt;
       font-weight: 500;
-      padding: 5px 12px;
+      padding: 3px 8px;
       border-radius: 4px;
     }
 
     .languages-list {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: 1fr;
+      gap: 4px;
     }
 
     .language-item {
@@ -296,7 +298,7 @@
       grid-template-columns: 1fr auto;
       align-items: center;
       gap: 6px 12px;
-      padding: 9px 12px;
+      padding: 5px 7px;
       border: 1px solid var(--line);
       border-radius: 6px;
       background: var(--surface);
@@ -355,10 +357,12 @@
         display: none !important;
       }
       .page {
-        width: auto;
-        min-height: auto;
+        width: 210mm;
+        height: auto;
+        min-height: 297mm;
+        overflow: visible;
         margin: 0;
-        padding: 0;
+        padding: 8mm 12mm 7mm;
         border-radius: 0;
         box-shadow: none;
       }
@@ -400,8 +404,8 @@
     <p class="profile">
       Développeuse Full Stack titulaire d'un DTS en Développement Digital (OFPPT) et inscrite en 3ᵉ année de
       Bachelor Développement d'Applications et Intelligence Artificielle (DAIA, temps aménagé) à l'EST Casablanca.
-      Expérience pratique en stage et projets sur des API REST, l'authentification, MySQL et des interfaces
-      responsives. Recherche d'un stage ou d'un premier poste à Casablanca (sur site ou hybride).
+      Expérience en développement d'applications web avec React.js, Laravel, API REST et MySQL.
+      Recherche un stage ou un premier poste en développement Full Stack à Casablanca (sur site ou hybride).
     </p>
 
     <h2>Compétences techniques</h2>
@@ -432,9 +436,10 @@
       </div>
       <div class="sub">Stage · Siège de Pizza Hut · Laravel, MySQL, API REST</div>
       <ul>
-        <li>Conçu la base de données MySQL reliant restaurants et agents de support.</li>
-        <li>Développé des API REST avec Laravel et structuré l'authentification / gestion des rôles.</li>
-        <li>Renforcé la sécurité des échanges et optimisé les performances applicatives.</li>
+        <li>Modélisé une base de données relationnelle MySQL reliant les restaurants, les agents et les tickets de support.</li>
+        <li>Développé des API REST Laravel pour la création, le suivi et la mise à jour des demandes avec validation des données.</li>
+        <li>Sécurisé les accès par authentification et gestion des rôles selon les profils utilisateurs.</li>
+        <li>Documenté les flux applicatifs et optimisé les requêtes SQL pour améliorer les performances.</li>
       </ul>
     </div>
 
@@ -446,20 +451,13 @@
       </div>
       <div class="sub">Projet de Fin d'Études · React.js, Laravel, MySQL, API REST</div>
       <ul>
-        <li>Développé une plateforme e-learning complète (cours, quiz, utilisateurs, notifications).</li>
-        <li>Intégré des API REST entre React.js et Laravel avec persistance MySQL et interface responsive.</li>
+        <li>Conçu une plateforme e-learning intégrant cours, quiz, gestion des utilisateurs et notifications.</li>
+        <li>Implémenté l'authentification, les autorisations par rôles et des API REST sécurisées reliant React.js à Laravel.</li>
+        <li>Modélisé les données dans une base relationnelle MySQL et développé des interfaces responsives.</li>
       </ul>
     </div>
-
-    <div class="page-footer">
-      <span>Hiba Niri — Développeuse Full Stack Junior</span>
-      <span>Page 1 / 2</span>
-    </div>
-  </section>
-
-  <!-- PAGE 2 -->
-  <section class="page">
-    <h2>Projets (suite)</h2>
+    
+    <h2>Projet académique</h2>
     <div class="block">
       <div class="block-head">
         <span>Application de gestion de stock</span>
@@ -467,64 +465,54 @@
       </div>
       <div class="sub">Projet académique · React.js, JavaScript, HTML5, CSS3, Bootstrap</div>
       <ul>
-        <li>Conçu des écrans responsives et des formulaires interactifs pour le suivi des stocks.</li>
-        <li>Amélioré l'ergonomie et la fluidité du parcours utilisateur.</li>
+        <li>Conçu des écrans responsifs pour la consultation, la création et la mise à jour des produits en stock.</li>
+        <li>Développé des formulaires interactifs avec React.js afin de faciliter la saisie et le suivi des mouvements de stock.</li>
+        <li>Structuré une interface claire et cohérente avec Bootstrap pour améliorer l'expérience utilisateur.</li>
       </ul>
     </div>
 
-    <h2>Formation</h2>
-    <div class="edu-item">
+    <div class="bottom-grid">
       <div>
-        <div class="edu-title">Bachelor en Technologie — DAIA (3ᵉ année, temps aménagé)</div>
-        <div class="sub" style="margin:2px 0 0;">EST Casablanca (en cours)</div>
-      </div>
-      <span class="date-text">2026 – 2027</span>
-    </div>
-    <div class="edu-item">
-      <div>
-        <div class="edu-title">DTS (Bac+2) en Développement Digital — Option Full Stack</div>
-        <div class="sub" style="margin:2px 0 0;">OFPPT, Institut Spécialisé</div>
-      </div>
-      <span class="date-text">2024 – 2026</span>
-    </div>
-    <div class="edu-item">
-      <div>
-        <div class="edu-title">Baccalauréat en Sciences Physiques</div>
-        <div class="sub" style="margin:2px 0 0;">Lycée Moulay Ismail, Casablanca</div>
-      </div>
-      <span class="date-text">2023</span>
-    </div>
-
-    <h2>Langues</h2>
-    <div class="languages-list">
-      <div class="language-item">
-        <span class="language-name">Français</span>
-        <span class="language-level">B1</span>
-        <div class="language-progress" aria-label="Français niveau B1">
-          <span></span>
+        <h2>Formation</h2>
+        <div class="edu-item">
+          <div>
+            <div class="edu-title">Bachelor en Technologie — DAIA (3ᵉ année, temps aménagé)</div>
+            <div class="sub" style="margin:2px 0 0;">EST Casablanca (en cours)</div>
+          </div>
+          <span class="date-text">2026 – 2027</span>
+        </div>
+        <div class="edu-item">
+          <div>
+            <div class="edu-title">DTS (Bac+2) en Développement Digital — Option Full Stack</div>
+            <div class="sub" style="margin:2px 0 0;">OFPPT, Institut Spécialisé</div>
+          </div>
+          <span class="date-text">2024 – 2026</span>
+        </div>
+        <div class="edu-item">
+          <div>
+            <div class="edu-title">Baccalauréat en Sciences Physiques</div>
+            <div class="sub" style="margin:2px 0 0;">Lycée Moulay Ismail, Casablanca</div>
+          </div>
+          <span class="date-text">2023</span>
         </div>
       </div>
-      <div class="language-item">
-        <span class="language-name">Anglais</span>
-        <span class="language-level">B1</span>
-        <div class="language-progress" aria-label="Anglais niveau B1">
-          <span></span>
+      <div>
+        <h2>Langues</h2>
+        <div class="languages-list">
+          <div class="language-item">
+            <span class="language-name">Arabe</span>
+            <span class="language-level">Maternel</span>
+          </div>
+          <div class="language-item">
+            <span class="language-name">Français</span>
+            <span class="language-level">B1</span>
+          </div>
+          <div class="language-item">
+            <span class="language-name">Anglais</span>
+            <span class="language-level">B1</span>
+          </div>
         </div>
       </div>
-    </div>
-
-    <h2>Qualités</h2>
-    <div class="qualities-list">
-      <span class="quality-item">Rigueur</span>
-      <span class="quality-item">Esprit d'analyse</span>
-      <span class="quality-item">Curiosité</span>
-      <span class="quality-item">Créativité</span>
-      <span class="quality-item">Travail d'équipe</span>
-    </div>
-
-    <div class="page-footer">
-      <span>Hiba Niri — Développeuse Full Stack Junior</span>
-      <span>Page 2 / 2</span>
     </div>
   </section>
 </body>
