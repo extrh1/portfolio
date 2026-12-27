@@ -78,8 +78,10 @@
     .header {
       border-top: 4px solid var(--accent);
       border-bottom: 1px solid var(--line);
-      padding: 14px 0 14px;
+      padding: 14px 0 14px 14px;
       margin-bottom: 16px;
+      border-left: 1px solid #e2e8f0;
+      background: linear-gradient(90deg, #f8fafc 0%, #ffffff 58%);
     }
 
     .header-top {
@@ -140,15 +142,25 @@
       text-transform: uppercase;
       letter-spacing: 1.2px;
       color: var(--accent);
-      margin: 18px 0 9px;
-      padding-bottom: 4px;
-      border-bottom: 1.5px solid var(--accent);
+      margin: 16px 0 9px;
+      padding: 0 0 5px 10px;
+      border-bottom: 1px solid #dbe3ef;
+      border-left: 3px solid var(--accent);
       font-weight: 700;
     }
 
     p {
       margin: 0 0 8px;
       color: #1e293b;
+    }
+
+    .profile {
+      border-left: 3px solid #93c5fd;
+      background: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 0 5px 5px 0;
+      margin-bottom: 4px;
+      text-align: justify;
     }
 
     .skills-grid {
@@ -161,8 +173,9 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-left: 3px solid var(--accent);
-      border-radius: 4px;
+      border-radius: 5px;
       padding: 9px 12px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
 
     .skill-label {
@@ -175,9 +188,13 @@
     }
 
     .block {
-      border-bottom: 1px solid #e2e8f0;
-      padding: 10px 2px 12px;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid #94a3b8;
+      border-radius: 5px;
+      background: #ffffff;
+      padding: 10px 12px 10px;
       margin-bottom: 10px;
+      box-shadow: 0 2px 7px rgba(15, 23, 42, 0.035);
     }
 
     .block:last-of-type {
@@ -223,9 +240,10 @@
       align-items: flex-start;
       gap: 16px;
       padding: 9px 12px;
-      border-radius: 4px;
+      border-radius: 5px;
       background: var(--surface);
       border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
       margin-bottom: 8px;
     }
 
@@ -249,6 +267,57 @@
       font-weight: 500;
       padding: 5px 12px;
       border-radius: 4px;
+    }
+
+    .languages-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .language-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 6px 12px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--surface);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .language-name {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .language-level {
+      min-width: 32px;
+      text-align: center;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 20px;
+      padding: 2px 8px;
+      font-size: 8pt;
+      font-weight: 700;
+    }
+
+    .language-progress {
+      grid-column: 1 / -1;
+      height: 5px;
+      overflow: hidden;
+      border-radius: 20px;
+      background: #dbeafe;
+    }
+
+    .language-progress span {
+      display: block;
+      width: 55%;
+      height: 100%;
+      border-radius: 20px;
+      background: var(--accent);
     }
 
     .page-footer {
@@ -306,12 +375,12 @@
         <span>·</span>
         <a href="https://github.com/extrh1" target="_blank" rel="noopener">GitHub</a>
         <span>·</span>
-        <a href="https://www.hiba.dev" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://extrh1.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a>
       </div>
     </header>
 
     <h2>Profil</h2>
-    <p>
+    <p class="profile">
       Développeuse Full Stack titulaire d'un DTS en Développement Digital (OFPPT) et inscrite en 3ᵉ année de
       Bachelor Développement d'Applications et Intelligence Artificielle (DAIA, temps aménagé) à l'EST Casablanca.
       Expérience pratique en stage et projets sur des API REST, l'authentification, MySQL et des interfaces
@@ -410,7 +479,22 @@
     </div>
 
     <h2>Langues</h2>
-    <p><strong>Français :</strong> B1 · <strong>Anglais :</strong> B1 · <strong>Arabe :</strong> À préciser</p>
+    <div class="languages-list">
+      <div class="language-item">
+        <span class="language-name">Français</span>
+        <span class="language-level">B1</span>
+        <div class="language-progress" aria-label="Français niveau B1">
+          <span></span>
+        </div>
+      </div>
+      <div class="language-item">
+        <span class="language-name">Anglais</span>
+        <span class="language-level">B1</span>
+        <div class="language-progress" aria-label="Anglais niveau B1">
+          <span></span>
+        </div>
+      </div>
+    </div>
 
     <h2>Qualités</h2>
     <div class="qualities-list">
